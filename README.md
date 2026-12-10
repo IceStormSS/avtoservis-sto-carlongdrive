@@ -4,6 +4,6 @@
 
 - Адреса: Луцьк, вул. Боженка, 34
 - Телефон: +380 67 494 1806
-- Сайт: https://icestormss.github.io/avtoservis-09-sto-carlongdrive/
+- Сайт: https://icestormss.github.io/avtoservis-sto-carlongdrive/
 
 Один файл `index.html` + два фото в `img/`. Ніяких збірок і залежностей.
